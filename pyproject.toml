@@ -1,0 +1,9 @@
+[project]
+name = "pipecat-grok-voice-agent"
+version = "0.1.0"
+description = "Minimal Grok voice agent using Pipecat"
+requires-python = ">=3.10"
+dependencies = [
+    "pipecat-ai[grok,runner,webrtc]==0.0.99",
+    "python-dotenv",
+]
